@@ -12,7 +12,7 @@
 请到最新 [**Releases**](https://github.com/JDDKCN/KCNLanzouDirectLink.Command/releases/) 处下载。
 
 ### 通过源代码构建
-请下载 [**项目源码**](https://github.com/JDDKCN/KCNLanzouDirectLink.Command/archive/refs/heads/main.zip) 自行编译，需要 `Visual Studio` 与 `.NET 9` 开发环境。
+请下载 [**项目源码**](https://github.com/JDDKCN/KCNLanzouDirectLink.Command/archive/refs/heads/main.zip) 自行编译，需要 `Visual Studio` 与 `.NET 10` 开发环境。
 
 ## 使用方法
 
